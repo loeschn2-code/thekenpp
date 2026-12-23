@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ken</title>
+<meta property="og:title" content="Ken: Save Everything You Ken.">
+<meta property="og:description" content="Ken keeps every article you save in one library, tagged with who you thought of when you read it.">
+<meta property="og:type" content="website">
+<meta name="description" content="Ken keeps every article you save in one library, tagged with who you thought of when you read it.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="img/logo.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--cream:#fefbeb;--navy:#102841;--mist:#d8e3ec;--amber:#e2a149;--blue:#3f7fb5;--grey:#586878;--line:#c5d6e3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:32px}
+body{margin:0;background:var(--cream);color:var(--navy);font:16px/1.625 Inter,system-ui,sans-serif;letter-spacing:-.015em;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ol{list-style:none}
+@media(max-width:500px){h2 br{display:none}}
+h2{font-size:clamp(34px,5vw,48px);line-height:1;letter-spacing:-.045em;font-weight:700;text-wrap:balance}
+h3{font-size:20px;line-height:1.35;letter-spacing:-.025em;font-weight:700}
+p{color:var(--grey)}
+a{color:inherit}a:focus-visible,.phones:focus-visible{outline:3px solid var(--blue);outline-offset:4px;border-radius:6px}
+svg{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+img{display:block;max-width:100%;height:auto}
+.w{width:min(1104px,100% - 40px);margin-inline:auto}
+.soon{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-size:14px;font-weight:600;white-space:nowrap}
+.soon i{width:8px;height:8px;border-radius:50%;background:var(--amber)}
+.big .soon{font-size:16px;padding:13px 24px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--amber);border-radius:99px;padding:5px 16px;font-size:14px;font-weight:600}.chip svg{width:16px;height:16px}
+.link{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:600;text-decoration:none}.link span{border-bottom:1.5px solid}.link:hover{color:var(--blue)}.link svg{width:16px;height:16px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;padding-block:24px;flex-wrap:wrap}
+header img{width:48px}nav{display:flex;gap:32px;font-size:14px;font-weight:500;color:var(--grey)}nav a{text-decoration:none;padding-block:12px}nav a:hover{color:var(--navy)}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding-block:64px 112px}
+.hero h1{font-size:clamp(44px,6.6vw,72px);line-height:1.04;letter-spacing:-.055em;margin:28px 0 24px}
+.hero p{font-size:18px;max-width:560px;text-wrap:pretty}.act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:32px}.act .link{font-size:14px}
+.hero>img{width:312px;margin-inline:auto;filter:drop-shadow(0 24px 36px #10284126)}
+@media(max-width:800px){nav{order:3;width:100%;justify-content:space-between;gap:12px}.hero{grid-template-columns:minmax(0,1fr);padding-block:32px 72px}}
+@media(max-width:400px){header .soon{font-size:13px;padding-inline:12px}}
+</style>
+<header class="w">
+<a href="#top" aria-label="Ken home"><img src="img/logo.webp" alt="Ken" width="97" height="97"></a>
+<nav aria-label="Main"><a href="#how">How it works</a><a href="#features">What's inside</a><a href="#app">See the app</a></nav>
+<span class="soon"><i></i>Coming soon to the App Store</span>
+</header>
+<main id="top">
+<section class="w hero">
+<div><span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 21.7a.5.5 0 0 0 .9 0l6.5-19a.5.5 0 0 0-.6-.6l-19 6.5a.5.5 0 0 0 0 .9l7.9 3.2a2 2 0 0 1 1.1 1.1z"/><path d="m21.9 2.1-10.9 11"/></svg>For iPhone</span>
+<h1>Save Everything You Ken.</h1>
+<p>Ken keeps every article you save in one library, tagged with who you thought of when you read it. When the moment's right, send it.</p>
+<div class="act big"><span class="soon"><i></i>Coming soon to the App Store</span><a class="link" href="#how"><span>See how it works</span></a></div></div>
+<img src="img/hero.webp" alt="Ken on an iPhone, showing the Library with one saved article tagged for a friend">
+</section>
+<style>
+.app{padding-bottom:96px}.app>p{font-size:18px;max-width:640px;margin:20px 0 40px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:28px;padding:32px 28px 28px;margin-top:40px;scroll-margin-top:24px}
+.panel h3{font-size:24px}.panel p{margin:8px 0 24px}
+.phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media(max-width:800px){.panel{padding:26px 20px 20px}.phones{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 12px;scroll-padding-left:20px}.phones img{flex:none;width:min(250px,72vw);scroll-snap-align:start}.app{padding-bottom:72px}}
+</style>
+<section class="w app" id="app">
+<h2>A closer look at Ken.</h2>
+<p>From saving something good to building a reading list together, see the app in action.</p>
+<div class="panel"><h3>Save it. Tag it. Send it.</h3><p>Share an article from Safari, choose who it’s for and keep it in your library.</p>
+<div class="phones" tabindex="0" role="region" aria-label="Saving and sending screenshots"><img src="img/app-1.webp" alt="Safari share sheet with Ken as an option" loading="lazy"><img src="img/app-2.webp" alt="Ken save screen: choose people, a folder, a note and tags" loading="lazy"><img src="img/app-3.webp" alt="A person’s page showing the articles tagged for them" loading="lazy"><img src="img/app-4.webp" alt="The Folders tab, with saved articles sorted by topic" loading="lazy"></div></div>
+<div class="panel" id="lists"><h3>Good reads, brought together.</h3><p>Create a reading list, give it a topic and invite someone to add their finds.</p>
+<div class="phones" tabindex="0" role="region" aria-label="Reading list screenshots"><img src="img/list-1.webp" alt="The Lists tab in Ken" loading="lazy"><img src="img/list-2.webp" alt="Creating a new list with a title, description and topics" loading="lazy"><img src="img/list-3.webp" alt="Inviting someone to a list with a code" loading="lazy"><img src="img/list-4.webp" alt="A finished reading list with one article" loading="lazy"></div></div>
+</section>
+<style>
+.how{background:var(--navy);color:var(--cream);padding-block:88px 96px}.how ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:56px}
+.how li{border-top:1px solid #ffffff40;padding-top:28px}.how b{display:block;font-size:48px;line-height:1.1;color:var(--amber);margin-bottom:22px}.how p{color:#cbd0cd;margin-top:8px}
+@media(max-width:800px){.how{padding-block:64px}.how ol{grid-template-columns:minmax(0,1fr);gap:32px;margin-top:40px}.how b{margin-bottom:12px}}
+</style>
+<section class="how" id="how" style="scroll-margin-top:-32px"><div class="w">
+<h2>From “you'd love this”<br> to sent, in three taps.</h2>
+<ol><li><b>1</b><h3>Share to Ken</h3><p>Reading something worth keeping? In Safari, tap Share, then Ken.</p></li><li><b>2</b><h3>Say who it's for</h3><p>Tag the people it made you think of, add a note and pick a folder.</p></li><li><b>3</b><h3>Save or send</h3><p>Keep it for later, or send it on the spot. Ken remembers what you sent, and when.</p></li></ol>
+</div></section>
+<style>
+.feat{padding-top:120px}.cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;margin-top:56px}
+.cards article{grid-column:span 2;background:#fff;border-radius:28px;padding:28px 28px 32px;box-shadow:0 1px 3px #10284114}.cards article:nth-child(-n+2){grid-column:span 3}
+.cards h3{font-size:24px;margin:22px 0 8px}.ic{display:grid;place-items:center;width:48px;height:48px;border-radius:20px;background:var(--mist)}
+.extra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;border-top:1px solid var(--line);margin-top:56px;padding-block:48px 112px}
+.extra>div{display:flex;gap:16px}.extra>div>svg{color:var(--blue);width:20px;height:20px;margin-top:4px}.extra h3{font-size:16px;letter-spacing:-.01em;font-weight:600;line-height:1.6}
+@media(max-width:800px){.feat{padding-top:72px}.cards{margin-top:36px;gap:16px}.cards article:nth-child(n){grid-column:1/-1}.extra{grid-template-columns:minmax(0,1fr);gap:24px;margin-top:40px;padding-block:36px 72px}}
+</style>
+<section class="w feat" id="features" style="scroll-margin-top:-40px">
+<h2>Five ways into<br> everything you've saved.</h2>
+<div class="cards"><article><b class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.5 5.1 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.500-6.900A2 2 0 0 0 16.800 4H7.200a2 2 0 0 0-1.700 1.100z"/></svg></b><h3>Library</h3><p>Everything you've saved, as tiles or a list. Switch to Unread to see what's still waiting for you.</p></article><article><b class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.900a2 2 0 0 1-1.700-.9l-.8-1.200A2 2 0 0 0 7.900 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></svg></b><h3>Folders</h3><p>File articles your way, and send a whole folder at once. Anything loose waits in Unfiled.</p></article><article><b class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.900M16 3.100a4 4 0 0 1 0 7.800"/></svg></b><h3>People</h3><p>See every article you've set aside for one person, or gather people into groups.</p></article><article><b class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.600 2.600A2 2 0 0 0 11.200 2H4a2 2 0 0 0-2 2v7.200a2 2 0 0 0 .6 1.400l8.700 8.700a2.400 2.400 0 0 0 3.400 0l6.600-6.600a2.400 2.400 0 0 0 0-3.400z"/><circle cx="7.500" cy="7.500" r=".6" fill="currentColor"/></svg></b><h3>Tags</h3><p>Attach topics to articles as you save them, then filter your library down to one.</p></article><article><b class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2"/><path d="M4 19.500v-15A2.500 2.500 0 0 1 6.500 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.500a1 1 0 0 1 0-5H20"/></svg></b><h3>Lists</h3><p>Build reading lists together. Invite others with a code and search lists by topic.</p></article></div>
+<div class="extra"><div><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.300-4.300"/></svg><div><h3>Find it again</h3><p>Search by title, site, note or person.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.750 9.750 0 0 1 6.700 2.700L21 8"/><path d="M21 3v5h-5M21 12a9 9 0 0 1-9 9 9.750 9.750 0 0 1-6.700-2.700L3 16"/><path d="M8 16H3v5"/></svg><div><h3>Sync, if you want it</h3><p>Sign in to keep your library in your account, or skip it and keep everything on your iPhone.</p></div></div><div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a10 10 0 1 1 10-10c0 2.800-2.200 4-4.500 4H15a2 2 0 0 0-1.600 3.200A1.750 1.750 0 0 1 12 22z"/><g fill="currentColor"><circle cx="13.500" cy="6.500" r=".6"/><circle cx="17.500" cy="10.500" r=".6"/><circle cx="6.500" cy="12.500" r=".6"/><circle cx="8.500" cy="7.500" r=".6"/></g></svg><div><h3>Your colours</h3><p>Pick the colour theme that suits you.</p></div></div></div>
+</section>
+<style>
+.hub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;background:var(--mist);border-radius:40px;padding:48px}
+.hub h2{margin:32px 0 24px;max-width:400px}.hub>div>p{font-size:18px;color:#344e66;margin-bottom:22px;max-width:460px}
+.hub ol{display:grid;gap:16px}.hub li{background:#fff;border-radius:22px;padding:24px 24px 28px}.hub small{font-size:14px;font-weight:600;color:var(--grey)}.hub h3{margin:4px 0 8px}
+.cta{width:min(1152px,100% - 24px);margin:112px auto 80px;background:var(--mist);border-radius:40px;padding:84px 24px 80px;text-align:center}.cta h2{margin-bottom:34px}
+footer{width:min(1152px,100% - 24px);margin:auto;border-top:1px solid var(--line);padding:32px 24px;display:flex;justify-content:space-between;align-items:center;color:var(--grey);font-size:14px}footer img{width:36px}
+@media(max-width:800px){.hub{grid-template-columns:minmax(0,1fr);gap:32px;padding:32px 20px 20px;border-radius:32px}.cta{margin-block:72px 48px;padding-block:64px;border-radius:32px}}
+</style>
+<section class="w hub">
+<div><span class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.900M16 3.100a4 4 0 0 1 0 7.800"/></svg>Collaboration Hub</span><h2>Curate a reading list. Share a little perspective.</h2>
+<p>Turn the articles you love into a thoughtful collection for others. Ken’s reading lists bring good finds together around a topic, an interest or something you want to explore with the people you know.</p>
+<a class="link" href="#lists"><span>See reading lists in the app</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2v8l3-3 3 3V2"/><path d="M4 19.500v-15A2.500 2.500 0 0 1 6.500 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.500a1 1 0 0 1 0-5H20"/></svg></a></div>
+<ol><li><small>01 / CURATE</small><h3>Give your good reads a home.</h3><p>Create a reading list, name it and choose a topic to bring related articles together.</p></li><li><small>02 / SHARE</small><h3>Bring others into the list.</h3><p>Invite people with a code so your collection becomes a shared place to discover something worth reading.</p></li><li><small>03 / COLLABORATE</small><h3>Make room for more perspectives.</h3><p>Invite others to contribute their finds and build a richer reading list together.</p></li></ol>
+</section>
+<section class="cta big"><h2>The next good read is<br> for someone you know.</h2><span class="soon"><i></i>Coming soon to the App Store</span></section>
+</main>
+<footer><img src="img/logo.webp" alt="Ken" width="97" height="97"><span>© 2026 Ken</span></footer>
+</body>
+</html>
